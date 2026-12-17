@@ -1,0 +1,13 @@
+[project]
+name = "technically-correct"
+version = "3.0.0"
+description = "Local party game powered by GitHub Copilot"
+requires-python = ">=3.11"
+dependencies = ["github-copilot-sdk==1.0.35"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["server"]
